@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f4f8;
+  margin: 0;
+  padding: 16px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  max-width: 500px;
+  margin: 0 auto 16px auto;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+}
+
+label {
+  display: block;
+  font-weight: bold;
+  margin-top: 12px;
+}
+
+input[type="file"],
+textarea {
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 16px;
+  padding: 8px;
+  margin-top: 4px;
+}
+
+textarea {
+  height: 100px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  margin-top: 12px;
+  color: white;
+  background: #4CAF50;
+}
+
+button.blue {
+  background: #2196F3;
+}
+
+#hideStatus, #readStatus {
+  font-weight: bold;
+}
+
+#result {
+  background: #f7f7f7;
+  padding: 8px;
+  border-radius: 6px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+a {
+  display: inline-block;
+  margin-top: 8px;
+  font-size: 16px;
+}

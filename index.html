@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Steganography Tool</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Steganography Tool</h1>
+
+  <!-- HIDE -->
+  <div class="card">
+    <h2>1. Hide a message</h2>
+
+    <label>Cover image (photo):</label>
+    <input type="file" id="coverFile" accept="image/*">
+
+    <label>Secret message:</label>
+    <textarea id="secretText"></textarea>
+
+    <button onclick="hideMessage()">Hide Message</button>
+    <p id="hideStatus"></p>
+    <div id="downloadArea"></div>
+  </div>
+
+  <!-- EXTRACT -->
+  <div class="card">
+    <h2>2. Read a hidden message</h2>
+
+    <label>Image with hidden message:</label>
+    <input type="file" id="stegoFile" accept="image/*">
+
+    <button class="blue" onclick="readMessage()">Read Message</button>
+    <p id="readStatus"></p>
+    <div id="result"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
